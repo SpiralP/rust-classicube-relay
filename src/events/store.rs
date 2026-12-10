@@ -3,7 +3,7 @@ use std::{
     time::{Duration, Instant},
 };
 
-use tracing::{debug, error, warn};
+use tracing::{debug, warn};
 
 use super::{CallbackFn, PartialStream, PartialStreamError};
 use crate::packet::{ContinuePacket, Packet, PlayerScope, Scope, StartPacket};
