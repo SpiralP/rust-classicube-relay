@@ -14,7 +14,7 @@ jobs:
     if: "${{ ! startsWith(github.event.head_commit.message, 'chore(release): ') }}"
 
   release:
-    uses: SpiralP/github-reusable-workflows/.github/workflows/release.yml@6388127ba94a35d69b1efc20d18291ffa7ccc373 # main
+    uses: SpiralP/github-reusable-workflows/.github/workflows/release.yml@8a26e916cf0843dae69ef0e14e1ef501d2919742 # main
     needs: build
     concurrency:
       group: release-${{ github.ref }}
@@ -54,6 +54,6 @@ jobs:
       cancel-in-progress: false
     steps:
       - id: deploy
-        uses: SpiralP/github-reusable-workflows/.github/actions/deploy-pages-from-run@6388127ba94a35d69b1efc20d18291ffa7ccc373 # main
+        uses: SpiralP/github-reusable-workflows/.github/actions/deploy-pages-from-run@8a26e916cf0843dae69ef0e14e1ef501d2919742 # main
         with:
           run-id: ${{ needs.release.outputs.dispatched-run-id }}
